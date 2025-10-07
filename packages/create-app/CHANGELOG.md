@@ -1,5 +1,11 @@
 # @backstage/create-app
 
+## 0.7.5-next.4
+
+### Patch Changes
+
+- Bumped create-app version.
+
 ## 0.7.5-next.3
 
 ### Patch Changes

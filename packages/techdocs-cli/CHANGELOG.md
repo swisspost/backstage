@@ -1,5 +1,11 @@
 # @techdocs/cli
 
+## 1.10.0-next.2
+
+### Minor Changes
+
+- 43afbe5: Techdocs CLI serve supports automatic refresh, relying on `mkdocs` `watch` feature.
+
 ## 1.9.9-next.1
 
 ### Patch Changes

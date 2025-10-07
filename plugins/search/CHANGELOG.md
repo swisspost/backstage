@@ -1,5 +1,13 @@
 # @backstage/plugin-search
 
+## 1.4.31-next.2
+
+### Patch Changes
+
+- 67a3e1a: Implemented AbortController request cancellation for overlapping search requests. This change ensures that when users type quickly, previous search requests are properly canceled before new ones start.
+- Updated dependencies
+  - @backstage/plugin-search-react@1.9.5-next.3
+
 ## 1.4.31-next.1
 
 ### Patch Changes
